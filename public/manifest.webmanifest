@@ -1,0 +1,1 @@
+{ "name": "Dashboard Kost", "short_name": "Kost", "start_url": "/", "display": "standalone", "background_color": "#F2F4F5", "theme_color": "#F2F4F5", "lang": "id", "icons": [{ "src": "/ikon.svg", "sizes": "any", "type": "image/svg+xml" }] }
